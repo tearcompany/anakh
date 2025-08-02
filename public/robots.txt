@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anakh-eternal.vercel.app/sitemap.xml
